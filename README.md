@@ -4,6 +4,7 @@ This repository contains the experimental notebooks associated with the preprint
 
 **Regularization by Change Budget: Controlling Model Adaptation via Constrained Optimization**  
 Preprint (Zenodo): https://doi.org/10.5281/zenodo.18166848
+Temporal: https://lnkd.in/eUgaxXKE
 
 The experiments are designed to **validate qualitative and structural properties** of the proposed method rather than to benchmark state-of-the-art performance.
 
